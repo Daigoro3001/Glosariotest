@@ -1,60 +1,16 @@
 {
   "titulo": "Glosario de términos",
-  "descripcion": "El presente tiene por finalidad presentar la definición de los eventos futuros identificados por el Centro Nacional de Planeamiento Estratégico (Ceplan) de acuerdo con las temáticas de estudio, los cuales serán empleados en la “Consulta técnica sobre eventos futuros que podrían afectar el desarrollo del perú (2026 - 2050)”",
+  "descripcion": "DESCRIPCION NUEVA",
   "logo": "logo_ceplan.png",
   "logo_dark": "logo_ceplan_dark.png",
   "tematicas": {
-    "Ambiente": {
-      "color": "#4CAF50",
-      "terminos": [
-        {
-          "termino": "Extraordinario Fenómeno de El Niño",
-          "descripcion": "El Fenómeno de El Niño es un evento climático donde se calientan anormalmente las aguas del océano Pacífico ecuatorial, alterando el clima en todo el mundo."
-        },
-        {
-          "termino": "Erupción volcánica de gran magnitud",
-          "descripcion": "La actividad volcánica extrema puede desencadenar una erupción de gran magnitud."
-        },
-        {
-          "termino": "Uso de la justicia a favor de la acción climática",
-          "descripcion": "El uso de la justicia a favor de la acción climática consiste en emplear tribunales para exigir que gobiernos y empresas reduzcan emisiones, protejan el ambiente y respeten derechos relacionados con el cambio climático."
-        },
-        {
-          "termino": "Fracaso de la acción climática",
-          "descripcion": "El fracaso de la acción climática se refiere a la incapacidad de los líderes mundiales para tomar medidas suficientes y urgentes frente al cambio climático, a pesar de las advertencias científicas. Esto ha provocado impactos graves e inevitables como olas de calor, huracanes, inundaciones y pérdida de biodiversidad."
-        },
-        {
-          "termino": "Aparición de zonas no habitables por temperaturas extremas",
-          "descripcion": "El calor extremo combinado con alta humedad puede exceder la capacidad humana de termorregulación, creando zonas geográficas inhabitables. Estas condiciones ya amenazan regiones como el Sahel, el sur de Asia y Oriente Medio."
-        },
-        {
-          "termino": "Regeneración natural de ecosistemas degradados por proyectos bioeconómicos",
-          "descripcion": "Se refiere a la recuperación activa y sostenible de entornos naturales dañados por actividades humanas, como la agricultura intensiva o la explotación de recursos, mediante prácticas que restauran la biodiversidad."
-        },
-        {
-          "termino": "Abandono de zonas costeras por aumento del nivel del mar",
-          "descripcion": "Se refiere al desplazamiento forzado de comunidades humanas debido al avance del mar, provocado por el derretimiento de glaciares y la expansión térmica de los océanos."
-        },
-        {
-          "termino": "Transformación del Amazonas en sabana por pérdida de humedad",
-          "descripcion": "La transformación del Amazonas en sabana ocurre por la pérdida de humedad provocada por la deforestación, incendios y sequías prolongadas."
-        },
-        {
-          "termino": "Colapso de biodiversidad andina por sobreexplotación",
-          "descripcion": "Ocurre cuando los recursos naturales son extraídos a un ritmo mayor al que pueden regenerarse, lo que lleva a la disminución acelerada de especies y ecosistemas."
-        },
-        {
-          "termino": "La era post-plástico",
-          "descripcion": "Es una etapa emergente en la que la sociedad transita hacia modelos económicos y tecnológicos que reducen drásticamente el uso de plásticos. Implica sustituir materiales plásticos por alternativas sostenibles, mejorar el reciclaje y fomentar la reutilización, impulsando así una economía circular."
-        }
-      ]
-    },
+    
     "Salud, Biotecnología y Bioseguridad": {
       "color": "#00BCD4",
       "terminos": [
         {
-          "termino": "Liberación de patógenos por deshielo de glaciares",
-          "descripcion": "El deshielo de glaciares por el cambio climático libera patógenos antiguos atrapados por milenios."
+          "termino": "Nuevo término",
+          "descripcion": "Descripcion de nuevo término"
         },
         {
           "termino": "Transformación del sistema de salud hacia hospitales virtuales",
